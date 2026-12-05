@@ -171,7 +171,7 @@ spec:
           redis:
             image:
               repository: docker.io/redis
-              tag: 8.4.8-alpine3.22@sha256:ff72f74e4f471df79ed920aa8bbc35efe72ff8a1f8acdc50aad5dbb9b14a4034
+              tag: 8.4.9-alpine3.22@sha256:6a37b80cc4ed1d0fd46a2d12e871e33aa5138f71096955721b37672e628e734e
             command:
               - redis-server
             env:
