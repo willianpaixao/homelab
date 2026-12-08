@@ -152,7 +152,7 @@ spec:
           dind:
             image:
               repository: docker
-              tag: 29-dind@sha256:fbbc96e0af32cdc190aff92ba97a1281a115351a723afe21af78879cc55126b0
+              tag: 29-dind@sha256:637dfe00c0d4978768f4037864ecf8cb35f7a7ca6125f588fda21846f324141f
             env:
               TZ: "${TIMEZONE}"
               DOCKER_TLS_CERTDIR: "/certs"
