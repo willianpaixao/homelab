@@ -57,3 +57,9 @@ spec:
       ports:
         - protocol: TCP
           port: 443
+    - to:
+        - ipBlock:
+            cidr: 192.168.0.2/32
+      ports:
+        - protocol: TCP
+          port: 11434
