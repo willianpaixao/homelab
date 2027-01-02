@@ -146,7 +146,7 @@ spec:
           read-aloud-worker:
             image:
               repository: ghcr.io/bookorbit/bookorbit-read-aloud-worker
-              tag: 3.12.0@sha256:6736758f4e776379ed7182bee893c027682c405060d1d06c45dee3b39cf8800a
+              tag: 3.14.0@sha256:3bdd1e8d3caf81c0833430b3807f863c626c7573921f769c949e69b93c4389c3
             env:
               TZ: ${TIMEZONE}
               READ_ALOUD_WORKER_HOST: 127.0.0.1
